@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tailor Pro System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🧵 Tailor Pro Management System</h1>
+
+<!-- SEARCH -->
+<input type="text" id="search" placeholder="Search Customer">
+<button onclick="searchCustomer()">Search</button>
+<button onclick="showData()">Reset</button>
+
+<br><br>
+
+<!-- FORM -->
+<input type="text" id="name" placeholder="Name">
+<input type="text" id="phone" placeholder="Phone">
+<input type="number" id="chest" placeholder="Chest">
+<input type="number" id="waist" placeholder="Waist">
+<input type="number" id="sleeve" placeholder="Sleeve">
+
+<button onclick="addCustomer()">Add / Update</button>
+<button onclick="clearForm()">Reset Form</button>
+
+<!-- TABLE -->
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Phone</th>
+<th>Chest</th>
+<th>Waist</th>
+<th>Sleeve</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+<tbody id="tableData"></tbody>
+</table>
+
+<script src="app.js"></script>
+</body>
+</html>
